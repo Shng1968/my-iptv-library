@@ -19,3 +19,5 @@ Copy the playlist URL and add it to a compatible IPTV player.
 ## Project Information
 
 This repository is maintained for personal IPTV playlist organization and learning.
+
+This branch is used for testing and learning GitHub.
